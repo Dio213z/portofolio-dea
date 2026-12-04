@@ -29,7 +29,9 @@ themeButton.addEventListener("click", () => {
 document.querySelector("#year").textContent = new Date().getFullYear();
 const contact = window.PORTFOLIO_CONTACT || {};
 function contactLink(target, label, href){ const a=document.createElement("a"); a.textContent=label; a.href=href; document.querySelector(target).replaceChildren(a); }
-if(typeof contact.email === "string" && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact.email)) contactLink("#email-contact",contact.email,"mailto:"+encodeURIComponent(contact.email));
+if(typeof contact.email === "string" && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact.email)) contactLink("#email-contact",contact.email,"mailto:"+contact.email);
 if(typeof contact.instagram === "string" && /^[a-zA-Z0-9._]{1,30}$/.test(contact.instagram)) contactLink("#social-contact","@"+contact.instagram,"https://www.instagram.com/"+contact.instagram+"/");
 
 if(typeof contact.whatsapp === 'string' && /^[1-9][0-9]{7,14}$/.test(contact.whatsapp)){ const target=document.querySelector('#whatsapp-contact');const a=document.createElement('a');a.href='https://wa.me/'+contact.whatsapp;a.textContent='+'+contact.whatsapp+' ↗';a.target='_blank';a.rel='noopener';target.replaceChildren(a);}
+
+if(contact.tiktok) contactLink("#tiktok-contact", "@"+contact.tiktok, "https://www.tiktok.com/@"+contact.tiktok);

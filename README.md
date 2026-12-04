@@ -36,3 +36,6 @@ Demo dibuat untuk portofolio ini, bukan klaim proyek terdahulu.
 ## Tampilan & animasi
 Pita bergoyang, potret dan surat melayang, hati di tepi layar, jam berputar, amplop melayang, dan efek scroll. Tombol jeda menghentikan animasi dekoratif; timer memiliki tombol jeda sendiri. Reduced motion perangkat dihormati. Menu mobile, tema terang/gelap dan navigasi keyboard tersedia.
 Lisensi font lokal disertakan di assets/fonts.
+
+## Pembaruan bilingual
+Buka index.html (Indonesia) atau index-en.html (English). Tombol ID / EN tersedia pada kedua halaman utama dan prestasi. Sertifikat HTML SoloLearn ditambahkan sebagai prestasi4.jpg. Kontak WhatsApp, Instagram, TikTok, dan email ada di footer. Foto profil tetap menggunakan URL eksternal bawaan.
