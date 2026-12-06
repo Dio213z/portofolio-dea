@@ -42,3 +42,6 @@ Buka index.html (Indonesia) atau index-en.html (English). Tombol ID / EN tersedi
 
 ## Pembaruan 6 Desember 2026
 Dua sertifikat tambahan: Introduction to CSS SoloLearn (prestasi5.jpg) dan Juara 2 Ju-Jitsu Fighting System Putri -57 kg PORKAB Sidoarjo 2026 (prestasi6.jpg). Galeri Indonesia dan Inggris kini berisi enam dokumentasi.
+
+## Pembaruan V3
+GitHub: https://github.com/tri960211-alt — tersedia di footer semua halaman ID/EN dan dapat diubah melalui config.js.

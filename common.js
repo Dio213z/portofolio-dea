@@ -35,3 +35,4 @@ if(typeof contact.instagram === "string" && /^[a-zA-Z0-9._]{1,30}$/.test(contact
 if(typeof contact.whatsapp === 'string' && /^[1-9][0-9]{7,14}$/.test(contact.whatsapp)){ const target=document.querySelector('#whatsapp-contact');const a=document.createElement('a');a.href='https://wa.me/'+contact.whatsapp;a.textContent='+'+contact.whatsapp+' ↗';a.target='_blank';a.rel='noopener';target.replaceChildren(a);}
 
 if(contact.tiktok) contactLink("#tiktok-contact", "@"+contact.tiktok, "https://www.tiktok.com/@"+contact.tiktok);
+if(typeof contact.github === "string" && /^[a-zA-Z0-9-]{1,39}$/.test(contact.github)){ const target=document.querySelector("#github-contact"); if(target){ const a=document.createElement("a"); a.href="https://github.com/"+contact.github; a.textContent="@"+contact.github+" ↗"; a.target="_blank"; a.rel="noopener noreferrer"; target.replaceChildren(a); } }
