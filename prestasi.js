@@ -23,7 +23,8 @@
   }
   function addCard(image, file) {
     const number = file.match(/^prestasi([1-9]\d*)\./i)[1];
-    const title = number === "4" ? "Introduction to HTML · SoloLearn" : "Pencapaian " + number;
+    const titles = {"4": "Introduction to HTML · SoloLearn", "5": "Introduction to CSS · SoloLearn", "6": "Juara 2 Ju-Jitsu · PORKAB Sidoarjo 2026"};
+    const title = titles[number] || "Pencapaian " + number;
     const article = document.createElement("article");
     article.className = "achievement-card";
     const button = document.createElement("button");

@@ -13,7 +13,7 @@ WhatsApp 087755277520 sudah ditautkan ke format internasional 6287755277520. Tau
 Edit config.js, bagian PORTFOLIO_PROFILE.imageUrl. Isi URL HTTPS publik langsung menuju gambar, bukan halaman album/login. Bisa juga path lokal assets/fotoprofil.jpg.
 objectPosition mengatur posisi pemotongan visual, misalnya center top.
 Jika URL kosong/gagal, website mencoba assets/fotoprofil.png, .jpg, .jpeg; terakhir menampilkan inisial dn.
-Foto asli belum diberikan. Email dan Instagram juga belum diberikan dan dapat diisi di config.js.
+Foto profil menggunakan URL eksternal bawaan. Kontak dapat diperbarui di config.js.
 
 ## Prestasi
 Folder asset disediakan untuk sertifikat/foto prestasi asli: prestasi1.png, prestasi2.jpg, prestasi3.jpeg, dan seterusnya.
@@ -39,3 +39,6 @@ Lisensi font lokal disertakan di assets/fonts.
 
 ## Pembaruan bilingual
 Buka index.html (Indonesia) atau index-en.html (English). Tombol ID / EN tersedia pada kedua halaman utama dan prestasi. Sertifikat HTML SoloLearn ditambahkan sebagai prestasi4.jpg. Kontak WhatsApp, Instagram, TikTok, dan email ada di footer. Foto profil tetap menggunakan URL eksternal bawaan.
+
+## Pembaruan 6 Desember 2026
+Dua sertifikat tambahan: Introduction to CSS SoloLearn (prestasi5.jpg) dan Juara 2 Ju-Jitsu Fighting System Putri -57 kg PORKAB Sidoarjo 2026 (prestasi6.jpg). Galeri Indonesia dan Inggris kini berisi enam dokumentasi.
